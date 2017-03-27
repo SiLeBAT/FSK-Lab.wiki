@@ -35,3 +35,19 @@ PMF-Independent-Var(s) | n.iter `||` Npos `||` Ntotal
 PMF-Independent-Var(s)_Unit | 
 PMF-Independent-Var(s)_Min | 1 `||` 1 `||` 1
 PMF-Independent-Var(s)_Max | 100000000 `||` 100000000 `||` 100000000
+
+## Data types
+Name | Data type
+---- | ---------
+Name | free text
+Identifier | free text
+Organism(s) | free text
+Organisms(s) details | free text
+Environment(s) | free text
+Environment(s) details | free text
+Creator | free text
+Reference-Description | free text
+Created | DD/MM/YYYY date
+Modified | DD/MM/YYYY date
+Rights | Free text
+PMF-General-Notes | Free text
