@@ -80,4 +80,4 @@ Edit the scripts in an FSK object.
 - Outputs: FSK object
 
 ## Behaviour
-Edit the scripts in an FSK object: model, parameters and visualization sripts. JavaScript based, its user interface may be also used in a browser in the KNIME web server.
+Edit the scripts in an FSK object: model, parameters and visualization scripts. JavaScript based, its user interface may be also used in a browser in the KNIME web server.
