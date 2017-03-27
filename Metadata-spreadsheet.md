@@ -39,14 +39,14 @@ PMF-Independent-Var(s)_Max | 100000000 `||` 100000000 `||` 100000000
 ## Data types
 Name | Data type
 ---- | ---------
-Name | free text
-Identifier | free text
-Organism(s) | free text
-Organisms(s) details | free text
-Environment(s) | free text
-Environment(s) details | free text
-Creator | free text
-Reference-Description | free text
+Name | Free text
+Identifier | Free text
+Organism(s) | Free text
+Organisms(s) details | Free text
+Environment(s) | Free text
+Environment(s) details | Free text
+Creator | Free text
+Reference-Description | Free text
 Created | DD/MM/YYYY date
 Modified | DD/MM/YYYY date
 Rights | Free text
@@ -55,3 +55,22 @@ PMF-Type | Controlled vocabulary
 PMF-Subject | Controlled vocabulary
 PMF-Software | Free text
 PMF-Link-URL | URL
+
+## PMF-Type
+|PMF types |
+| -------- |
+| Growth |
+| Inactivation |
+| Survival |
+| Rate-Transfer |
+| Growth / No-Growth |
+| Spoilage |
+| Production |
+| Growth-Diff |
+| Rate-Growth / Survival / Inactivation |
+| MPD |
+| Reduction due to processing |
+| LPD |
+| Time to X lag reduction |
+| Relative rate of spoilage (RRS) |
+| Dose-response |
