@@ -28,4 +28,10 @@ PMF-Goodness-Of-Fit |
 PMF-Stochastic-Modeling? | 
 PMF-Prediction-Conditions | Static
 PMF-Dependent-Var(s) | Prevalence
-PMF-Dependent-Var(s) Unit | % (percent)
+PMF-Dependent-Var(s)_Unit | % (percent)
+PMF-Dependent-Var(s)_Min | 0
+PMF-Dependent-Var(s)_Max | 100
+PMF-Independent-Var(s) | n.iter `||` Npos `||` Ntotal
+PMF-Independent-Var(s)_Unit | 
+PMF-Independent-Var(s)_Min | 1 `||` 1 `||` 1
+PMF-Independent-Var(s)_Max | 100000000 `||` 100000000 `||` 100000000
