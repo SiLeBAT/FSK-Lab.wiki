@@ -14,3 +14,18 @@ Organism(s) details |
 Environment(s) | Broiler
 Environment(s) details | Broiler as living organism
 Creator | Carolina Plaza-Rodríguez `||` Guido Correia Carreira
+Reference Description | C. Plaza-Rodríguez, H. Sharp, U. Roesler, A. Friese, A. Kaesbohrer (2015), Development of a model for the spread of ESBL/AmpC E.coli in broiler production. Poster presented at the National Symposium on zoonosis Research, Berlin, Germany
+Creator | 11.18.2015
+Modified | 06.09.2015
+Rights | Public
+Notes | This module initializes the prevalence of ESBL E.Coli among parent flocks. Initialization is beeing done by drawing a random sample (with a sample size of n.iter) with values between 0 and 100 from a Beta distribution whose parameters are given by the values Npos and Ntotal (see below).
+PMF-Type | Prevalence
+PMF-Subject | Prevalence
+PMF-Software | R / KNIME
+PMF-Link-URL |
+PMF-Curation status | No
+PMF-Goodness-Of-Fit |
+PMF-Stochastic-Modeling? | 
+PMF-Prediction-Conditions | Static
+PMF-Dependent-Var(s) | Prevalence
+PMF-Dependent-Var(s) Unit | % (percent)
