@@ -51,7 +51,7 @@ Created | DD/MM/YYYY date
 Modified | DD/MM/YYYY date
 Rights | Free text
 PMF-General-Notes | Free text
-PMF-Type | Controlled vocabulary
+PMF-Type | [Controlled vocabulary](##PMF-Type)
 PMF-Subject | Controlled vocabulary
 PMF-Software | Free text
 PMF-Link-URL | URL
