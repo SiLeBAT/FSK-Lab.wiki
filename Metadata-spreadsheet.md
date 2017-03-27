@@ -52,7 +52,7 @@ Modified | DD/MM/YYYY date
 Rights | Free text
 PMF-General-Notes | Free text
 PMF-Type | [PMF types](#pmf-type)
-PMF-Subject | [PMF subjects](#pmf-subjects)
+PMF-Subject | [PMF subjects](#pmf-subject)
 PMF-Software | Free text
 PMF-Link-URL | URL
 
