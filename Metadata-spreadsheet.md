@@ -51,8 +51,8 @@ Created | DD/MM/YYYY date
 Modified | DD/MM/YYYY date
 Rights | Free text
 PMF-General-Notes | Free text
-PMF-Type | [Controlled vocabulary](#pmf-type)
-PMF-Subject | Controlled vocabulary
+PMF-Type | [PMF types](#pmf-type)
+PMF-Subject | [PMF subjects](#pmf-subjects)
 PMF-Software | Free text
 PMF-Link-URL | URL
 
@@ -74,3 +74,16 @@ PMF-Link-URL | URL
 | Time to X lag reduction |
 | Relative rate of spoilage (RRS) |
 | Dose-response |
+
+## PMF-Subject
+| PMF-Subject |
+| ----------- |
+| microbial growth / survival / inactivation |
+| colonisation |
+| toxin production |
+| carry-over |
+| dose-response |
+| sporulation |
+| germination |
+| spoilage |
+| metabolite production |
