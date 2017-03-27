@@ -7,7 +7,7 @@ Creates an FSK object.
 - Location to model script (mandatory)
 - Location to parameters script (optional)
 - Location to visualization script (optional)
-- Location to XLSX file with metadata (optional)
+- Location to XLSX file with metadata (optional). File described in [Metadata spreadsheet](Metadata-spreadsheet)
 
 ## Behaviour
 Creates an FSK object with the script and metadata provided by the user.
