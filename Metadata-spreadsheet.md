@@ -9,11 +9,11 @@ Information | Example
 ----------- | -------
 Name        | ESBL Ecoli in Broiler
 Identifier  | initialize_parents_flocks.R
-Organism(s) | Escherichia coli o157:h7 `||` Broiler
+Organism(s) | Escherichia coli o157:h7 \|\| Broiler
 Organism(s) details | 
 Environment(s) | Broiler
 Environment(s) details | Broiler as living organism
-Creator | Carolina Plaza-Rodríguez `||` Guido Correia Carreira
+Creator | Carolina Plaza-Rodríguez \|\| Guido Correia Carreira
 Reference Description | C. Plaza-Rodríguez, H. Sharp, U. Roesler, A. Friese, A. Kaesbohrer (2015), Development of a model for the spread of ESBL/AmpC E.coli in broiler production. Poster presented at the National Symposium on zoonosis Research, Berlin, Germany
 Creator | 11.18.2015
 Modified | 06.09.2015
@@ -31,10 +31,10 @@ PMF-Dependent-Var(s) | Prevalence
 PMF-Dependent-Var(s)_Unit | % (percent)
 PMF-Dependent-Var(s)_Min | 0
 PMF-Dependent-Var(s)_Max | 100
-PMF-Independent-Var(s) | n.iter `||` Npos `||` Ntotal
+PMF-Independent-Var(s) | n.iter \|\| Npos \|\| Ntotal
 PMF-Independent-Var(s)_Unit | 
-PMF-Independent-Var(s)_Min | 1 `||` 1 `||` 1
-PMF-Independent-Var(s)_Max | 100000000 `||` 100000000 `||` 100000000
+PMF-Independent-Var(s)_Min | 1 \|\| 1 \|\| 1
+PMF-Independent-Var(s)_Max | 100000000 \|\| 100000000 \|\| 100000000
 
 ## Data types
 Name | Data type
