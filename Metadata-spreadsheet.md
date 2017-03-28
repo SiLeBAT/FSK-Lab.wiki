@@ -3,7 +3,7 @@ The spreadsheet file has the *Metadata-Sheet* with the following structure.
 Information concept | Information | Dimension | Format | CodeList-Lookup | Example (value)
 --------------------| ----------- | --------- | ------ | --------------- | ---------------
 
-Out of these six columns only two the *Example (value)* column is relevant.
+Out of these six columns only the *Example (value)* column is relevant.
 
 Information | Example
 ----------- | -------
