@@ -39,6 +39,13 @@ This nodes runs an FSK model.
 - Inputs: FSK object and optional metadata table
 - Outputs: FSK object and generated image
 
+## Settings
+- Width. Width of the plot.
+- Height. Height of the plot.
+- Resolution. Nominal resolution in PPI (positive nominal integer). `NA` if undefined.
+- Background colour
+- Text point size: Point size of plotted text.
+
 ## Behaviour
 Runs the input model and updates its workspace with the model results. A chart or plot is generated if a visualization script is provided.
 
@@ -54,13 +61,6 @@ Modifies the metadata in an FSK object.
 Extracts the R workspace out of an FSK object. The R workspace may be used with KNIME R nodes.
 - Inputs: FSK object
 - Output: RPortObject
-
-## Settings
-- Width. Width of the plot.
-- Height. Height of the plot.
-- Resolution. Nominal resolution in PPI (positive nominal integer). `NA` if undefined.
-- Background colour
-- Text point size: Point size of plotted text.
 
 ## Behaviour
 Extracts the R workspace out of an FSK object and places it into the output RPortObject. If the R workspace is null or non-existent (as when the model has not been run), the generated RPortObject would be null.
