@@ -58,7 +58,7 @@ Extracts the R workspace out of an FSK object. The R workspace may be used with 
 ## Settings
 - Width. Width of the plot.
 - Height. Height of the plot.
-- Resolution. Nominal resolution in PPI (positive nominal integer). NA if undefined.
+- Resolution. Nominal resolution in PPI (positive nominal integer). `NA` if undefined.
 - Background colour
 - Text point size: Point size of plotted text.
 
