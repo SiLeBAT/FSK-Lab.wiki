@@ -55,6 +55,13 @@ Extracts the R workspace out of an FSK object. The R workspace may be used with 
 - Inputs: FSK object
 - Output: RPortObject
 
+## Settings
+- Width. Width of the plot.
+- Height. Height of the plot.
+- Resolution. Nominal resolution in PPI (positive nominal integer). NA if undefined.
+- Background colour
+- Text point size: Point size of plotted text.
+
 ## Behaviour
 Extracts the R workspace out of an FSK object and places it into the output RPortObject. If the R workspace is null or non-existent (as when the model has not been run), the generated RPortObject would be null.
 
