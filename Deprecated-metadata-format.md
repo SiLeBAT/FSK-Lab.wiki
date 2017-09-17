@@ -32,3 +32,9 @@ Notes:
 * Date properties have the date format "MM-dd-yyyy".
 * The model type property is `null` if not set.
 * the model class property is `ModelClass.UNKNOWN` if not set.
+
+# Software
+| Software |
+| -------- |
+| R |
+| Matlab |
