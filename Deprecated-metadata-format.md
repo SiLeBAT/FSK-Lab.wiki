@@ -10,7 +10,7 @@
 | Creator | `String` |
 | Family name | `String` |
 | Contact | `String` |
-| Software | `Software` |
+| Software | [`Software`](https://github.com/SiLeBAT/FSK-Lab/wiki/Deprecated-metadata-format#software) |
 | Reference description | `String` |
 | Reference description link | `String` |
 | Creation date | `Date` |
