@@ -27,3 +27,15 @@ String indicating the package type.
 | Windows | win.binary      |
 | Mac     | mac.binary      |
 | UNIX    | source          |
+
+# RWrapper
+`RWrapper` is an utility class within `RController` that eases up issuing R commands by wrapping the most used commands in Java methods. Since the R commands are issued with pieces of strings, the smallest typo could break a node execution.
+
+| Function | Origin | Description |
+| :------- | :----: | :---------- |
+| library | R | Loads an R library. |
+| installPackages | R | Installs a local R package. |
+| addPackage | miniCRAN | Add a list of packages to a miniCRAN repository. |
+| checkVersions | miniCRAN | Get file paths for the specified packages. |
+| makeRepo | miniCRAN | Creates a local repository in the specified path. |
+| pkgDep | miniCRAN | Retrieve package dependencies. |
