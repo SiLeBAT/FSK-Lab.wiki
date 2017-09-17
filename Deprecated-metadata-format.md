@@ -37,3 +37,16 @@ Notes:
 | -------- |
 | R |
 | Matlab |
+
+# Variable
+| Property | Type |
+| -------- | ---- |
+| Name | `String` |
+| Unit | `String` |
+| Mininum value | `String` |
+| Maximum value | `String` |
+| Data type | `DataType` |
+
+Notes:
+* String properties are null or empty Strings when not set.
+* Data type is null when not set.
