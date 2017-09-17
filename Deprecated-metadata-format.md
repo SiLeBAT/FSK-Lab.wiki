@@ -18,8 +18,8 @@
 | Rights | `String` |
 | Notes | `String` |
 | Curation status | `boolean` |
-| Model type | `ModelType` |
-| Model class | `Model class` |
+| Model type | [pmfml `ModelType`](https://github.com/SiLeBAT/pmfml/blob/master/src/main/java/de/bund/bfr/pmfml/ModelType.java) |
+| Model class | [pmfml `ModelClass`](https://github.com/SiLeBAT/pmfml/blob/master/src/main/java/de/bund/bfr/pmfml/ModelClass.java) |
 | Food process | `String` |
 | Dependent variables | `List<Variable>` |
 | Independent variables | `List<Variable>` |
