@@ -33,9 +33,9 @@ String indicating the package type.
 
 | Function | Origin | Description |
 | :------- | :----: | :---------- |
-| library | R | Loads an R library. |
-| installPackages | R | Installs a local R package. |
-| addPackage | miniCRAN | Add a list of packages to a miniCRAN repository. |
-| checkVersions | miniCRAN | Get file paths for the specified packages. |
-| makeRepo | miniCRAN | Creates a local repository in the specified path. |
-| pkgDep | miniCRAN | Retrieve package dependencies. |
+| `library` | R | Loads an R library. |
+| `installPackages` | R | Installs a local R package. |
+| `addPackage` | miniCRAN | Add a list of packages to a miniCRAN repository. |
+| `checkVersions` | miniCRAN | Get file paths for the specified packages. |
+| `makeRepo` | miniCRAN | Creates a local repository in the specified path. |
+| `pkgDep` | miniCRAN | Retrieve package dependencies. |
