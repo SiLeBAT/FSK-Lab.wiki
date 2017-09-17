@@ -1,0 +1,34 @@
+| Property | Type | Notes |
+| :------- | :--: | :---- |
+| Model name | `String` ||
+| Model id | `String` ||
+| Model link | `String` ||
+| Organism | `String` ||
+| Organism details | `String` | |
+| Matrix | `String` ||
+| Matrix details | `String` ||
+| Creator | `String` ||
+| Family name | `String` ||
+| Contact | `String` ||
+| Software | `Software` ||
+| Reference description | `String` ||
+| Reference description link | `String` ||
+| Creation date | `Date` ||
+| Modification date | `Date` ||
+| Rights | `String` ||
+| Notes | `String` ||
+| Curation status | `boolean` ||
+| Model type | `ModelType` ||
+| Model class | `Model class` ||
+| Food process | `String` ||
+| Dependent variables | `List<Variable>` ||
+| Independent variables | `List<Variable>` ||
+| Has data | `boolean` ||
+
+
+Notes:
+* String properties may be `null` or empty string if not set.
+* Date properties are `null` when not set.
+* Date properties have the date format "MM-dd-yyyy".
+* The model type property is `null` if not set.
+* the model class property is `ModelClass.UNKNOWN` if not set.
