@@ -21,8 +21,8 @@
 | Model type | [pmfml `ModelType`](https://github.com/SiLeBAT/pmfml/blob/master/src/main/java/de/bund/bfr/pmfml/ModelType.java) |
 | Model class | [pmfml `ModelClass`](https://github.com/SiLeBAT/pmfml/blob/master/src/main/java/de/bund/bfr/pmfml/ModelClass.java) |
 | Food process | `String` |
-| Dependent variables | `List<Variable>` |
-| Independent variables | `List<Variable>` |
+| Dependent variables | List<[`Variable`](https://github.com/SiLeBAT/FSK-Lab/wiki/Deprecated-metadata-format#variable)> |
+| Independent variables | List<[`Variable`](https://github.com/SiLeBAT/FSK-Lab/wiki/Deprecated-metadata-format#variable)> |
 | Has data | `boolean` |
 
 Notes:
