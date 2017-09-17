@@ -8,3 +8,7 @@
 The libraries are kept in a tiny local CRAN repository avoiding duplicates and unnecessary downloads of libraries already installed. This repository is build on top of Microsoft's R package [miniCRAN](https://www.r-pkg.org/pkg/miniCRAN).
 
 The CRAN repository is created in a temporary folder which is deleted after JVM shutdown.
+
+# Contents
+* Repository path. Path where the binary and source libraries are downloaded. It constitutes a CRAN mirror. This path is used to access the files of the libraries needed by the model. An use case is the Writer node which includes all the necessary library files in the FSK file.
+* Installation path. Path where the libraries are installed to. This path is used for the models to use their required libraries.
