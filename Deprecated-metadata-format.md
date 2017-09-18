@@ -75,3 +75,48 @@ Implementation:
 | integer | Integers. |
 | numeric | Real numbers. |
 | array | Arrays. |
+
+# FskMetaDataFields
+Implementation:
+* Project: `de.bund.bfr.knime.fsklab.nodes`
+* Class: `de.bund.bfr.knime.fsklab.nodes.FskMetaDataFields`
+
+Enum keeping the names of the properties of [`FskMetaData`](https://github.com/SiLeBAT/FSK-Lab/wiki/Deprecated-metadata-format#fskmetadata) and the row number in the spreadsheet.
+
+| Property | Row number |
+| -------- | ---------- |
+| Model name | 1 |
+| Model id | 2 |
+| Model link | 0 |
+| Organism name | 3 |
+| Organism details | 4 |
+| Environment name | 5 |
+| Environment details | 6 |
+| Creator | 7 |
+| Family name | 8 |
+| Contact | 0 |
+| Software | 0 |
+| Reference description | 8 |
+| Reference description link | 0 |
+| Creation date | 9 |
+| Modification date | 10 |
+| Rights | 11 |
+| Notes | 12 |
+| Curation status | 0 |
+| Type | 13 |
+| Subject | 14 |
+| Food process | 0 |
+| Dependent variables | 21 |
+| Dependent variables units | 22 |
+| Dependent variables types | 0 |
+| Dependent variables mins | 23 |
+| Dependent variables maxs | 24 |
+| Independent variables | 25 |
+| Independent variables units | 26 |
+| Independent variables types | 0 |
+| Independent variables mins | 27 |
+| Independent variables maxs | 28 |
+| Independent variables values | 0 |
+
+Notes:
+* Properties with row number 0 are missing in the spreadsheet.
