@@ -1,3 +1,8 @@
+# FskMetaData
+Implementation:
+* Project: `de.bund.bfr.knime.fsklab.nodes`
+* Class: `de.bund.bfr.knime.fsklab.nodes.FskMetaData`
+
 | Property | Type |
 | :------- | :--: |
 | Model name | `String` |
@@ -33,12 +38,20 @@ Notes:
 * the model class property is `ModelClass.UNKNOWN` if not set.
 
 # Software
+Implementation:
+* Project: `de.bund.bfr.knime.fsklab.nodes`
+* Class: `de.bund.bfr.knime.fsklab.nodes.FskMetaData.Software`
+
 | Software |
 | -------- |
 | R |
 | Matlab |
 
 # Variable
+Implementation:
+* Project: `de.bund.bfr.knime.fsklab.nodes`
+* Class: `de.bund.bfr.knime.fsklab.nodes.Variable`
+
 | Property | Type |
 | -------- | ---- |
 | Name | `String` |
