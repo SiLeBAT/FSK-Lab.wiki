@@ -58,7 +58,7 @@ Implementation:
 | Unit | `String` |
 | Mininum value | `String` |
 | Maximum value | `String` |
-| Data type | `DataType` |
+| Data type | [`DataType`](https://github.com/SiLeBAT/FSK-Lab/wiki/Deprecated-metadata-format#datatype) |
 
 Notes:
 * String properties are `null` or empty Strings when not set.
