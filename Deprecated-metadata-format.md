@@ -63,3 +63,15 @@ Implementation:
 Notes:
 * String properties are `null` or empty Strings when not set.
 * Data type is `null` when not set.
+
+# DataType
+Implementation:
+* Project: `de.bund.bfr.knime.fsklab.nodes`
+* Class: `de.bund.bfr.knime.fsklab.nodes.Variable.DataType`
+
+| DataType | Description |
+| -------- | ----------- |
+| character | String values. |
+| integer | Integers. |
+| numeric | Real numbers. |
+| array | Arrays. |
