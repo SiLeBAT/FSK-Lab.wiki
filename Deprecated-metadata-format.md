@@ -48,5 +48,5 @@ Notes:
 | Data type | `DataType` |
 
 Notes:
-* String properties are null or empty Strings when not set.
-* Data type is null when not set.
+* String properties are `null` or empty Strings when not set.
+* Data type is `null` when not set.
