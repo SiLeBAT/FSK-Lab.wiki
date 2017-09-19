@@ -1,6 +1,6 @@
 # FskMetaData
 Implementation:
-* Project: `de.bund.bfr.knime.fsklab.nodes`
+* Project: `de.bund.bfr.knime.fsklab.nodes.deprecated`
 * Class: `de.bund.bfr.knime.fsklab.nodes.FskMetaData`
 
 | Property | Type |
@@ -39,7 +39,7 @@ Notes:
 
 # Software
 Implementation:
-* Project: `de.bund.bfr.knime.fsklab.nodes`
+* Project: `de.bund.bfr.knime.fsklab.nodes.deprecated`
 * Class: `de.bund.bfr.knime.fsklab.nodes.FskMetaData.Software`
 
 | Software |
@@ -49,7 +49,7 @@ Implementation:
 
 # Variable
 Implementation:
-* Project: `de.bund.bfr.knime.fsklab.nodes`
+* Project: `de.bund.bfr.knime.fsklab.nodes.deprecated`
 * Class: `de.bund.bfr.knime.fsklab.nodes.Variable`
 
 | Property | Type |
@@ -66,7 +66,7 @@ Notes:
 
 # DataType
 Implementation:
-* Project: `de.bund.bfr.knime.fsklab.nodes`
+* Project: `de.bund.bfr.knime.fsklab.nodes.deprecated`
 * Class: `de.bund.bfr.knime.fsklab.nodes.Variable.DataType`
 
 | DataType | Description |
@@ -78,7 +78,7 @@ Implementation:
 
 # FskMetaDataFields
 Implementation:
-* Project: `de.bund.bfr.knime.fsklab.nodes`
+* Project: `de.bund.bfr.knime.fsklab.nodes.deprecated`
 * Class: `de.bund.bfr.knime.fsklab.nodes.FskMetaDataFields`
 
 Enum keeping the names of the properties of [`FskMetaData`](https://github.com/SiLeBAT/FSK-Lab/wiki/Deprecated-metadata-format#fskmetadata) and the row number in the spreadsheet.
