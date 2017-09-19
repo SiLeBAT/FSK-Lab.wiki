@@ -93,7 +93,7 @@ Enum keeping the names of the properties of [`FskMetaData`](https://github.com/S
 | Environment name | 5 |
 | Environment details | 6 |
 | Creator | 7 |
-| Family name | 8 |
+| Family name | 0 |
 | Contact | 0 |
 | Software | 0 |
 | Reference description | 8 |
