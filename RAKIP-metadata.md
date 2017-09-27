@@ -130,3 +130,36 @@
 | fittingProcedure | String |
 | exposure | [`Exposure`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#exposure) |
 | event | `List<String>` |
+
+## Parameter
+
+| Properties | Type |
+| ---------- | ---- |
+| id | String |
+| classification | Parameter.Classification |
+| name | String |
+| description | String |
+| unit | String |
+| unitCategory | String |
+| dataType | String |
+| source | String |
+| subject | String |
+| distribution | String |
+| value | String |
+| reference | String |
+| variabilitySubject | String |
+| modelApplicability | `List<String>` |
+| error | double |
+
+## PopulationGroup
+
+## Product
+
+## Scope
+
+## Simulation
+
+## Study
+
+## StudySample
+
