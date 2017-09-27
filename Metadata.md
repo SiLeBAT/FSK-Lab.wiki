@@ -1,4 +1,4 @@
-# GenericModel
+# RAKIP GenericModel
 
 ## Assay
 
@@ -11,11 +11,11 @@
 
 | Properties | Type |
 | ---------- | ---- |
-| study | [`Study`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#study) |
-| studySample | [`StudySample`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#studysample) |
-| dietaryAssessmentMethod | [`DietaryAssessmentMethod`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#dietaryassessmentmethod) |
+| study | [`Study`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#study) |
+| studySample | [`StudySample`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#studysample) |
+| dietaryAssessmentMethod | [`DietaryAssessmentMethod`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#dietaryassessmentmethod) |
 | laboratoryAccreditation | `List<String>` |
-| assay | [`Assay`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#assay) |
+| assay | [`Assay`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#assay) |
 
 
 ## DietaryAssessmentMethod
@@ -58,7 +58,7 @@
 | language | String |
 | software | String |
 | languageWrittenIn | String |
-| modelCategory | [`ModelCategory`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#modelcategory) |
+| modelCategory | [`ModelCategory`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#modelcategory) |
 | status | Status |
 | objective | String |
 | description | String |
@@ -67,10 +67,10 @@
 
 | Properties | Type |
 | ---------- | ---- |
-| generalInformation | [`GeneralInformation`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#genericmodel) |
+| generalInformation | [`GeneralInformation`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#genericmodel) |
 | scope | Scope |
-| dataBackground | [`DataBackground`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#databackground) |
-| modelMath | [`ModelMath`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#modelmath) |
+| dataBackground | [`DataBackground`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#databackground) |
+| modelMath | [`ModelMath`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#modelmath) |
 
 ## Hazard
 
@@ -128,7 +128,7 @@
 | bic | double |
 | modelEquation | `List<String>` |
 | fittingProcedure | String |
-| exposure | [`Exposure`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#exposure) |
+| exposure | [`Exposure`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#exposure) |
 | event | `List<String>` |
 
 ## Parameter
@@ -189,9 +189,9 @@
 
 | Properties | Type |
 | ---------- | ---- |
-| product | [`Product`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#product) |
-| hazard | [`Hazard`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#hazard) |
-| populationGroup | [`PopulationGroup`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#populationgroup) |
+| product | [`Product`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#product) |
+| hazard | [`Hazard`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#hazard) |
+| populationGroup | [`PopulationGroup`](https://github.com/SiLeBAT/FSK-Lab/wiki/metadata#populationgroup) |
 | generalComment | String |
 | region | `List<String>` |
 | country | `List<String>` |
