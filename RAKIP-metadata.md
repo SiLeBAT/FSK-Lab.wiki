@@ -11,9 +11,9 @@
 
 | Properties | Type |
 | ---------- | ---- |
-| study | Study |
-| studySample | StudySample |
-| dietaryAssessmentMethod | DietaryAssessmentMethod |
+| study | [`Study`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#study) |
+| studySample | [`StudySample`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#studysample) |
+| dietaryAssessmentMethod | [`DietaryAssessmentMethod`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#dietaryassessmentmethod) |
 | laboratoryAccreditation | `List<String>` |
 | assay | [`Assay`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#assay) |
 
