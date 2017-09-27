@@ -70,7 +70,7 @@
 | generalInformation | [`GeneralInformation`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#genericmodel) |
 | scope | Scope |
 | dataBackground | [`DataBackground`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#databackground) |
-| modelMath | ModelMath |
+| modelMath | [`ModelMath`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#modelmath) |
 
 ## Hazard
 
