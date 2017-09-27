@@ -179,7 +179,7 @@
 | productionMethod | `List<String>` |
 | packaging | `List<String>` |
 | productTreatment | `List<String>` |
-| originCountry | Stirng |
+| originCountry | String |
 | originArea | String |
 | fisheriesArea | String |
 | productionDate | Date |
@@ -189,9 +189,9 @@
 
 | Properties | Type |
 | ---------- | ---- |
-| product | Product(https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#product) |
-| hazard | Hazard(https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#hazard) |
-| populationGroup | PopulationGroup(https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#populationgroup) |
+| product | [`Product`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#product) |
+| hazard | [`Hazard`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#hazard) |
+| populationGroup | [`PopulationGroup`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#populationgroup) |
 | generalComment | String |
 | region | `List<String>` |
 | country | `List<String>` |
@@ -243,3 +243,27 @@
 | samplingSize | String |
 | lotSizeUnit | String |
 | samplingPoint | String |
+
+## Implementation
+
+* Project: `de.bund.bfr.knime.fsklab.nodes`
+
+| Element | Class |
+| ------- | ----- |
+| Assay | `de.bund.bfr.knime.fsklab.rakip.Assay` |
+| DataBackground | `de.bund.bfr.knime.fsklab.rakip.DataBackground`|
+| DietaryAssessmentMethod | `de.bund.bfr.knime.fsklab.rakip.DietaryAssessmentMethod` |
+| Exposure | `de.bund.bfr.knime.fsklab.rakip.Exposure` |
+| GeneralInformation | `de.bund.bfr.knime.fsklab.rakip.GeneralInformation` |
+| GenericModel | `de.bund.bfr.knime.fsklab.rakip.GeericModel` |
+| Hazard | `de.bund.bfr.knime.fsklab.rakip.Hazard` |
+| ModelCategory | `de.bund.bfr.knime.fsklab.rakip.ModelCategory` |
+| ModelEquation | `de.bund.bfr.knime.fsklab.rakip.ModelEquation` |
+| ModelMath | `de.bund.bfr.knime.fsklab.rakip.ModelMath` |
+| Parameter | `de.bund.bfr.knime.fsklab.rakip.Parameter` |
+| PopulationGroup | `de.bund.bfr.knime.fsklab.rakip.PopulationGroup` |
+| Product | `de.bund.bfr.knime.fsklab.rakip.Product` |
+| Scope | `de.bund.bfr.knime.fsklab.rakip.Scope` |
+| Simulation | `de.bund.bfr.knime.fsklab.rakip.Simulation` |
+| Study | `de.bund.bfr.knime.fsklab.rakip.Study` |
+| StudySample | `de.bund.bfr.knime.fsklab.rakip.StudySample` |
