@@ -15,7 +15,7 @@
 | studySample | StudySample |
 | dietaryAssessmentMethod | DietaryAssessmentMethod |
 | laboratoryAccreditation | `List<String>` |
-| assay | [`Assay`](https://github.com/SiLeBAT/FSK-Lab/wiki/_new#assay) |
+| assay | [`Assay`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#assay) |
 
 
 ## DietaryAssessmentMethod
@@ -58,7 +58,7 @@
 | language | String |
 | software | String |
 | languageWrittenIn | String |
-| modelCategory | [`ModelCategory`(https://github.com/SiLeBAT/FSK-Lab/wiki/_new#ModelCategory) |
+| modelCategory | [`ModelCategory`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#modelcategory) |
 | status | Status |
 | objective | String |
 | description | String |
@@ -69,7 +69,7 @@
 | ---------- | ---- |
 | generalInformation | GeneralInformation |
 | scope | Scope |
-| dataBackground | [`DataBackground`](https://github.com/SiLeBAT/FSK-Lab/wiki/_new#DataBackground)
+| dataBackground | [`DataBackground`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#databackground)
 | modelMath | ModelMath |
 
 ## Hazard
