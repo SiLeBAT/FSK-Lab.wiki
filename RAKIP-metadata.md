@@ -67,9 +67,9 @@
 
 | Properties | Type |
 | ---------- | ---- |
-| generalInformation | GeneralInformation |
+| generalInformation | [`GeneralInformation`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#genericmodel) |
 | scope | Scope |
-| dataBackground | [`DataBackground`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#databackground)
+| dataBackground | [`DataBackground`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#databackground) |
 | modelMath | ModelMath |
 
 ## Hazard
@@ -104,4 +104,29 @@
 | modelClass | String |
 | modelSubClass | `List<String>` |
 | modelSubSubClass | `List<String>` |
-| basicProcess | `List<String> |
+| basicProcess | `List<String>` |
+
+## ModelEquation
+
+| Properties | Type |
+| ---------- | ---- |
+| equationName | String |
+| equationClass | String |
+| equationReference | `List<String>` |
+| equation | String |
+
+## ModelMath
+
+| Properties | Type |
+| ---------- | ---- |
+| parameter | `List<String>` |
+| sse | double |
+| mse | double |
+| rmse | double |
+| rSquared | double |
+| aic | double |
+| bic | double |
+| modelEquation | `List<String>` |
+| fittingProcedure | String |
+| exposure | [`Exposure`](https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#exposure) |
+| event | `List<String>` |
