@@ -62,3 +62,12 @@
 | status | Status |
 | objective | String |
 | description | String |
+
+## GenericModel
+
+| Properties | Type |
+| ---------- | ---- |
+| generalInformation | GeneralInformation |
+| scope | Scope |
+| dataBackground | [`DataBackground`](https://github.com/SiLeBAT/FSK-Lab/wiki/_new#DataBackground)
+| modelMath | ModelMath |
