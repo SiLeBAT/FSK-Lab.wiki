@@ -58,7 +58,7 @@
 | language | String |
 | software | String |
 | languageWrittenIn | String |
-| modelCategory | ModelCategory |
+| modelCategory | [`ModelCategory`(https://github.com/SiLeBAT/FSK-Lab/wiki/_new#ModelCategory) |
 | status | Status |
 | objective | String |
 | description | String |
@@ -96,3 +96,12 @@
 | quantificationLimit | String |
 | leftCensoredData | String |
 | rangeOfContamination | String |
+
+## ModelCategory
+
+| Properties | Type |
+| ---------- | ---- |
+| modelClass | String |
+| modelSubClass | `List<String>` |
+| modelSubSubClass | `List<String>` |
+| basicProcess | `List<String> |
