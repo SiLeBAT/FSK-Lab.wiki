@@ -71,3 +71,28 @@
 | scope | Scope |
 | dataBackground | [`DataBackground`](https://github.com/SiLeBAT/FSK-Lab/wiki/_new#DataBackground)
 | modelMath | ModelMath |
+
+## Hazard
+
+| Properties | Type |
+| ---------- | ---- |
+| hazardType | String |
+| hazardName | String |
+| hazardDescription | String |
+| hazardUnit | String |
+| adverseEffect | String |
+| origin | String |
+| benchmarkDose | String |
+| maximumResidueLimit | String |
+| noObservedAdverse | String |
+| lowestObservedAdverse | String |
+| acceptableOperator | String |
+| acuteReferenceDose | String |
+| acceptableDailyIntake | String |
+| hazardIndSum | String |
+| laboratoryName | String |
+| laboratoryCountry | String |
+| detectionLimit | String |
+| quantificationLimit | String |
+| leftCensoredData | String |
+| rangeOfContamination | String |
