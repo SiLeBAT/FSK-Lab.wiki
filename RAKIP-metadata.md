@@ -14,6 +14,5 @@
 | study | Study |
 | studySample | StudySample |
 | dietaryAssessmentMethod | DietaryAssessmentMethod |
-| laboratoryAccreditation | List<String> |
+| laboratoryAccreditation | `List<String>` |
 | assay | [`Assay`](https://github.com/SiLeBAT/FSK-Lab/wiki/_new#assay) |
-
