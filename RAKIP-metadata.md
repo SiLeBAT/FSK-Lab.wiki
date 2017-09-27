@@ -153,13 +153,93 @@
 
 ## PopulationGroup
 
+| Properties | Type |
+| ---------- | ---- |
+| populationName | String |
+| targetPopulation | String |
+| populationSpan | `List<String>` |
+| populationDescription | `List<String>` |
+| populationAge | `List<String>` |
+| populationGender | String |
+| bmi | `List<String>` |
+| specialDietGroups | `List<String>` |
+| patternConsumption | `List<String>` |
+| region | `List<String>` |
+| country | `List<String>` |
+| populationRiskFactor | `List<String>` |
+| season | `List<String>` |	
+
 ## Product
+
+| Properties | Type |
+| ---------- | ---- |
+| environmentName | String |
+| environmentDescription | String |
+| environmentUnit | String |
+| productionMethod | `List<String>` |
+| packaging | `List<String>` |
+| productTreatment | `List<String>` |
+| originCountry | Stirng |
+| originArea | String |
+| fisheriesArea | String |
+| productionDate | Date |
+| expirationDate | Date |
 
 ## Scope
 
+| Properties | Type |
+| ---------- | ---- |
+| product | Product(https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#product) |
+| hazard | Hazard(https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#hazard) |
+| populationGroup | PopulationGroup(https://github.com/SiLeBAT/FSK-Lab/wiki/RAKIP-metadata#populationgroup) |
+| generalComment | String |
+| region | `List<String>` |
+| country | `List<String>` |
+
 ## Simulation
+
+| Properties | Type |
+| ---------- | ---- |
+| algorithm | String |
+| simulatedModel | String |
+| parameterSettigns | `List<String>` |
+| description | String |
+| plotSettings | `List<String>` |
+| visualizationScript | String |
 
 ## Study
 
+| Properties | Type |
+| ---------- | ---- |
+| title | String |
+| description | String |
+| designType | String |
+| measurementType | String |
+| technologyType | String |
+| technologyPlatform | String |
+| accreditationProcedure | String |
+| protocolName | String |
+| protocolType | String |
+| protocolDescription | String |
+| protocolUri | URI |
+| protocolVersion | String |
+| parametersName | String |
+| componentsName | String |
+| componentsType | String |
+
 ## StudySample
 
+| Properties | Type |
+| ---------- | ---- |
+| sample | String |
+| moisturePercentage | double |
+| fatPercentage | double |
+| collectionProtocol | String |
+| samplingStrategy | String |
+| samplingProgramType | String |
+| samplingMethod | String |
+| samplingPlan | String |
+| samplingWeight | String |
+| samplingSize | String |
+| lotSizeUnit | String |
+| samplingPoint | String |
