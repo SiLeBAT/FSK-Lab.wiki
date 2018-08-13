@@ -13,7 +13,7 @@ change is due to problems with the builds where the category was not assigned
 when building throught the `site.xml` file.
 
 ## Building
-![](imgs/deployable_features1.png "Deployable features wizard")
+![](img/deployable_features1.png "Deployable features wizard")
 
 To start the building process the wizard can be accessed through *File* >
 *Export* and *Deployable features* inside of *Plug-in Development*. This
@@ -25,7 +25,7 @@ case are:
 * `de.bund.bfr.knime.fsklab.feature` for new nodes
 * `de.bund.bfr.knime.fsklab.legacy.feature` for deprecated nodes
 
-![](imgs/deployable_features_location.png "Deployable features location")
+![](img/deployable_features_location.png "Deployable features location")
 
 The destination folder needs to be the location of the *P2 project*. Later it
 will explained why.
@@ -38,12 +38,12 @@ Regarding the options we need to check:
 In the *Categorize repository* we need to reference the `fsk_categories.xml`
 file. The build starts with the Finish button.
 
-![](imgs/deployable_features_option.png "Deployable features options")
+![](img/deployable_features_option.png "Deployable features options")
 
 If everything went fine now we should have *features*, *plugins*,
 *artifacts.jar* and *contents.jar* in our *P2 project*.
 
-![](imgs/p2_with_build.png "P2 with build")
+![](img/p2_with_build.png "P2 with build")
 
 A longer and more exhaustive tutorial on this wizard is available at
 http://www.vogella.com/tutorials/EclipsePlugin/article.html#exercise-create-an-update-site-your-plug-in.
