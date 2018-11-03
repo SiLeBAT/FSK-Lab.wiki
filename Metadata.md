@@ -609,11 +609,11 @@ Example:
 
 | Property | Type | Cardinality |
 | :------- | :--- | :---------: |
-| study | Study | 1 |
-| studySample | StudySample | 0 |
-| dietaryAssessmentMethod | DietaryAssessmentMethod | 0 |
-| laboratory | Laboratory | 0 |
-| assay | Assay | 0 |
+| study | [Study](#study) | 1 |
+| studySample | [StudySample](#studysample) | 0 |
+| dietaryAssessmentMethod | [DietaryAssessmentMethod](#dietaryassessmentmethod) | 0 |
+| laboratory | [Laboratory](#laboratory) | 0 |
+| assay | [Assay](#assay) | 0 |
 
 Example:
 ```json
@@ -679,18 +679,18 @@ Example:
 | name | EString | 1..1 |
 | source | EString | 0..1 |
 | identifier | EString | 1..1 |
-| author | Contact | 1 |
-| creators | Contact | 0 |
+| author | [Contact](#contact) | 1 |
+| creators | [Contact](#contact) | 0 |
 | creationDate | EDate | 1..1 |
 | modificationDate | EDate | 0 |
 | rights | EString | 1..1 |
 | available | EBoolean | 0..1 |
 | format | EString | 0..1 |
-| reference | Reference | 1 |
+| reference | [Reference](#reference) | 1 |
 | language | EString | 0..1 |
 | software | EString | 0..1 |
 | languageWrittenIn | EString | 0..1 |
-| modelCategory | ModelCategory | 0 |
+| modelCategory | [ModelCategory](#modelcategory) | 0 |
 | status | EString | 0..1 |
 | objective | EString | 0..1 |
 | description | EString | 0..1 |
@@ -858,11 +858,11 @@ Example:
 
 | Property | Type | Cardinality |
 | :------- | :--- | :---------: |
-| parameter | Parameter | 1 |
+| parameter | [Parameter](#parameter) | 1 |
 | qualityMeasures | StringObject | 0 |
-| modelEquation | ModelEquation | 0 |
+| modelEquation | [ModelEquation](#modelequation) | 0 |
 | fittingProcedure | EString | 0..1 |
-| exposure | Exposure | 0 |
+| exposure | [Exposure](#exposure) | 0 |
 | event | StringObject | 0 |
 
 Example:
@@ -893,17 +893,17 @@ Example:
 | Property | Type | Cardinality |
 | :------- | :--- | :---------: |
 | parameterID | EString | 1..1 |
-| parameterClassification | ParameterClassification | 1..1 |
+| parameterClassification | [ParameterClassification](#parameterclassification) | 1..1 |
 | parameterName | EString | 1..1 |
 | parameterDescription | EString | 0..1 |
 | parameterUnit | EString | 1..1 |
 | parameterUnitCategory | Estring | 0..1 |
-| parameterDataType | ParameterType | 1..1 |
+| parameterDataType | [ParameterType](#parametertype) | 1..1 |
 | parameterSource | EString | 0..1 |
 | parameterSubject | EString | 0..1 |
 | parameterDistribution | EString | 0..1 |
 | parameterValue | EString | 0..1 |
-| reference | Reference | 0 |
+| reference | [Reference](#reference) | 0 |
 | parameterVariabilitySubject | EString | 0..1 |
 | parameterValueMin | EString | 0..1 |
 | parameterValueMax | EString | 0..1 |
@@ -1084,7 +1084,7 @@ Example:
 | Property | Type | Cardinality |
 | :------- | :--- | :---------: |
 | isReferenceDescription | EBoolean | 1..1 |
-| publicationType | PublicationType | 0..1 |
+| publicationType | [PublicationType](#publicationtype) | 0..1 |
 | publicationDate | EDate | 0..1 |
 | pmid | EString | 0..1 |
 | doi | EString | 0..1 |
@@ -1223,12 +1223,12 @@ Example:
 
 | Property | Type | Cardinality |
 | :------- | :--- | :---------: |
-| product | Product | 0 |
-| hazard | Hazard | 0 |
-| populationGroup | PopulationGroup | 0 |
-| generalComment | GeneralComment | 0..1 |
+| product | [Product](#product) | 0 |
+| hazard | [Hazard](#hazard) | 0 |
+| populationGroup | [PopulationGroup](#populationgroup) | 0 |
+| generalComment | EString | 0..1 |
 | temporalInformation | EString | 0..1 |
-| spatialInformation | SpatialInformation | 0 |
+| spatialInformation | [SpatialInformation](#spatialinformation) | 0 |
 
 Example:
 ```json
