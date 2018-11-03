@@ -638,7 +638,6 @@ Example:
 | Assay | assay |
 
 ## DietaryAssessmentMethod
-Mapping of RAKIP DietaryAssessmentMethod and FSKML DietaryAssessmentMethod.
 
 | Property | Type | Cardinality |
 | :------- | :--- | :---------- |
