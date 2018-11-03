@@ -858,6 +858,7 @@ Example:
 ### Mapping to RAKIP ModelMath
 
 | RAKIP | FSKML |
+| :---- | :---- |
 | Parameter / Factor / Input / Output / "Data column" | Parameter |
 | Quality measures | qualityMeasures |
 | Model equation | modelEquation |
