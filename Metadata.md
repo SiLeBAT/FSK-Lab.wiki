@@ -507,6 +507,28 @@ This translate to a JSON object with these four attributes:
 }
 ```
 
+FSKML defines a number of metadata classes:
+* [Assay](#assay)
+* [Contact](#contact)
+* [DataBackground](#databackground)
+* [DietaryAssessmentMethod](#dietaryassessmentmethod)
+* [GeneralInformation](#generalinformation)
+* [Hazard](#hazard)
+* [Laboratory](#laboratory)
+* [ModelCategory](#modelcategory)
+* [ModelMath](#modelmath)
+* [Parameter](#parameter)
+* [ParameterClassification](#parameterclassification)
+* [ParameterType](#parametertype)
+* [PopulationGroup](#populationgroup)
+* [Product](#product)
+* [Reference](#reference)
+* [PublicationType](#publicationtype)
+* [SpatialInformation](#spatialinformation)
+* [Scope](#scope)
+* [Study](#study)
+* [StudySample](#studysample)
+
 ## Assay
 
 | Property | Type | Cardinality |
@@ -583,7 +605,7 @@ Example:
 }
 ```
 
-## Data Background
+## DataBackground
 
 | Property | Type | Cardinality |
 | :------- | :--- | :---------: |
