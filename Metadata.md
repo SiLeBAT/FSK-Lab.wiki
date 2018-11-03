@@ -868,35 +868,45 @@ Example:
 
 ## Parameter
 
-Mapping of RAKIP Parameter and FSKML Parameter.
-
-| Property | Type | Property | Type |
-| :------- | :--- | :------- | :--- |
-| Parameter ID | String | parameterID | EString |
-| Parameter classification | String | parameterClassification | ParameterClassification |
-| Parameter name | String | parameterName | EString |
-| Parameter description | String | parameterDescription | EString |
-| Parameter unit | String | parameterUnit | EString |
-| Parameter unit category | String | parameterUnitCategory | EString |
-| Parameter data type | String | parameterDataType | ParameterType |
-| Parameter source | String | parameterSource | EString |
-| Parameter subject | String | parameterSubject | EString |
-| Parameter distribution | String | parameterDistribution | EString |
-| Parameter value | String | parameterValue | EString |
-| Parameter Reference | String | reference | Reference |
-| Parameter variability subject | String | parameterVariabilitySubject | EString |
-| Parameter value max | String | parameterValueMin | EString |
-| Parameter value min | String | parameterValueMax | EString |
-| Parameter error | String | parameterError | EString |
-
 | Property | Type | Cardinality |
 | :------- | :--- | :---------: |
-| Parameter ID | EString | |
-| Parameter classification | ParameterClassification | |
-| Parameter name | EString | |
-| Parameter description | EString | |
-| Parameter unit | EString | |
-| Parameter unit category | Estring | |
+| parameterID | EString | 1..1 |
+| parameterClassification | ParameterClassification | 1..1 |
+| parameterName | EString | 1..1 |
+| parameterDescription | EString | 0..1 |
+| parameterUnit | EString | 1..1 |
+| parameterUnitCategory | Estring | 0..1 |
+| parameterDataType | ParameterType | 1..1 |
+| parameterSource | EString | 0..1 |
+| parameterSubject | EString | 0..1 |
+| parameterDistribution | EString | 0..1 |
+| parameterValue | EString | 0..1 |
+| reference | Reference | 0 |
+| parameterVariabilitySubject | EString | 0..1 |
+| parameterValueMin | EString | 0..1 |
+| parameterValueMax | EString | 0..1 |
+| parameterError | EString | 0..1 |
+
+### Mapping to RAKIP Parameter
+
+| RAKIP | FSKML |
+| :---- | :---- |
+| Parameter ID | parameterID |
+| Parameter classification | parameterClassification |
+| Parameter name | parameterName |
+| Parameter description | parameterDescription |
+| Parameter unit | parameterUnit |
+| Parameter unit category | parameterUnitCategory |
+| Parameter data type | parameterDataType |
+| Parameter source | parameterSource |
+| Parameter subject | parameterSubject |
+| Parameter distribution | parameterDistribution |
+| Parameter value | parameterValue |
+| Parameter Reference | reference |
+| Parameter variability subject | parameterVariabilitySubject |
+| Parameter value min | parameterValueMin |
+| Parameter value max | parameterValueMax |
+| Parameter error | parameterError |
 
 ### ParameterClassification
 
@@ -926,6 +936,7 @@ Mapping of RAKIP Parameter and FSKML Parameter.
 | Other | Other | 11 |
 | String | String | 12 |
 
+Example:
 ```json
 {
       "eClass" : "http://BfR/bund/de/knime/model/metadata_V1.0.3#//Parameter",
