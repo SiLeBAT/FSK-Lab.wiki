@@ -19,4 +19,5 @@
 * File inputs are case sensitive (workspace.Rdata/Workspace.RData)
 * You must use'.' and not',' for decimal numbers
 * Parameter names and IDs should not contain a dot
+* Parameter defined as input or constant must have a value.
 * Parameters referenced in the default values of other parmaterers must be defined before being referenced.
