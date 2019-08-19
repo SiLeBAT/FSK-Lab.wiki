@@ -1,4 +1,4 @@
-# Outdate
+# Outdated
 
 This is outdated as all the builds are now made with Eclipse Tycho.
 
