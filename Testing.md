@@ -63,3 +63,6 @@ The results of the tests in a fragment can be aggregated to the tests report in 
     <scope>test</scope>
 </dependency>
 ```
+
+The builds on Travis CI are uploading the test reports to [codecove.io](https://codecov.io/gh/SiLeBAT/FSK-Lab) where they can be accessed. This report is also available locally in the test report project.
+![](img/coverage-chart.png "Code coverage chart")
