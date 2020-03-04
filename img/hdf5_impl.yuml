@@ -1,0 +1,2 @@
+[<<WorkspaceManager>>;getRData(): File;getHDFData(): File]^-.-[FskxWorkspaceManager|-path:File;-rDataLocation:String;-hdfDataLocation:String],
+[<<WorkspaceManager>>;getRData(): File;getHDFData(): File]^-.-[LocalWorkspaceManager|-rDataFile: File; -hdfDataFile: File],
