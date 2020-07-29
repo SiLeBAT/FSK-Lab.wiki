@@ -25,13 +25,13 @@ The test workflows are executed by [Travis-CI](https://travis-ci.org/), both in 
 
 ![Basic Test Workflow](https://user-images.githubusercontent.com/38949263/88805241-2e084f80-d1af-11ea-915f-1e47745535e2.PNG)
 
-- annotation (yellow):
+- **Annotation** (yellow):
   - The Test Workflow needs to have an annotation that explains its basic function and purpose.
-- original workflow (blue):
+- **Original workflow** (blue):
   - The part of the workflow, that creates the output that needs validation.
   - All external files or resources need to be available to the workflow.
-- Control table (green)
+- **Control table** (green)
   - The table containing the expected output of the original workflow
-- Comparison (red)
+- **Comparison** (red)
   - Comparing the created output with the expected output
   - If comparison is successful: write file "output.table" to the base workflow directory.
