@@ -128,7 +128,7 @@ JS source that defines all the metadata schemas. The schemas share common metada
 * vocabulary: Optional property for those metadata definitions that have an asssociated vocabulary. It takes one of the values for the vocabulary parameter of the microservice.
 * required: Optional boolean property. It is only included for mandatory properties. When missing, the property is considered non mandatory.
 
-TODO: List of supported types:
+List of supported types:
 - text. Free text. It can have an associated vocabulary.
 - text-array. Array of free text. It can have an associated vocabulary.
 - url.
