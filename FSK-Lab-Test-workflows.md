@@ -1,0 +1,17 @@
+#FSK-Lab Test workflows
+These workflows are part of the FSK-Lab Test Pipeline. They use the [KNIME Testing Framework](https://www.knime.com/blog/enter-the-era-of-automated-workflow-testing-and-validation) to make sure, that workflows already in use are not compromized by potential errors in new FSK-Lab builds. 
+The test workflows are executed by [Travis-CI](https://travis-ci.org/), both in a Linux & Windows environment.
+
+###Structure & Constraints
+- Workflow must be compatible to KNIME 3.7.2 & KNIME 4.1.2
+- Self contained:
+  - The Workflow needs to contain every resource file within itself.
+  - All paths to resource files need to be relavive ([KNIME protocol](https://www.knime.com/knime-introductory-course/chapter2/section1/absolute-and-relative-paths-knime-protocol))
+- Comparison to an expected result:
+  - The workflow needs to have a result that can be validated (e.g. metadata table, image plot, file)
+  - The validation is done by using the KNIME Testing Framework nodes (e.g. "Table Difference Checker")
+  - The validation is against an already existing result (e.g. a previously created table)
+  - The already existing result needs to be available within the workflow
+- Output:
+  - If the workflow produces the expected result, it will create a file "output.table".
+  - The existence of this file is evidence of the successful test.
