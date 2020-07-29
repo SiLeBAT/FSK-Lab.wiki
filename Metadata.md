@@ -43,6 +43,8 @@ The RAKIP vocabularies have been rewritten to a tiny embedded H2 database that i
 For more information on the tables and their content please see https://github.com/RakipInitiative/vocabularies.
 
 ## Internal microservice
+Located at de.bund.bfr.knime.fsklab.service.
+
 The microservice included in FSK-Lab is started in a separated thread with KNIME and dies when KNIME closes. This service is running at port 8080 and allows to communicate the Java implementation of the nodes or backend with the Javascript views through AJAX calls. One of the uses currently is to expose the vocabularies DB to the editor that used to take a BLOB passed as a fake JS source to the JS view.
 
 The service has three endpoints:
@@ -116,8 +118,10 @@ All the model classes are extending a generic Model class with the only requirem
 
 # BfR JS libraries
 Located at de.bund.bfr.knime.fsklab.nodes/js-lib/bfr.
-- fskmetadata: UI schema
-- fskutil: tiny UI framework, widgets, etc.
+
+Basic UI elements used in the nodes EditorJS, SimulationConfiguratorJS & Joiner:
+- fskmetadata.js: UI schema
+- fskutil.js: tiny UI framework, widgets, etc.
 
 ## UI schema
 JS source that defines all the metadata schemas. The schemas share common metadata elements like parameter or reference. Every metadata element describe each property with attributes:
