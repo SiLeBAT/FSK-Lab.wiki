@@ -43,6 +43,8 @@ The RAKIP vocabularies have been rewritten to a tiny embedded H2 database that i
 For more information on the tables and their content please see https://github.com/RakipInitiative/vocabularies.
 
 ## Internal microservice
+Located at de.bund.bfr.knime.fsklab.service.
+
 The microservice included in FSK-Lab is started in a separated thread with KNIME and dies when KNIME closes. This service is running at port 8080 and allows to communicate the Java implementation of the nodes or backend with the Javascript views through AJAX calls. One of the uses currently is to expose the vocabularies DB to the editor that used to take a BLOB passed as a fake JS source to the JS view.
 
 The service has three endpoints:
