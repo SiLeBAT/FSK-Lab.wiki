@@ -20,5 +20,5 @@ The test workflows are executed by [Travis-CI](https://travis-ci.org/), both in 
 ##Guide to create the Test Workflow
 ###
 
-
+![Basic Test Workflow](https://user-images.githubusercontent.com/38949263/88805241-2e084f80-d1af-11ea-915f-1e47745535e2.PNG)
 
