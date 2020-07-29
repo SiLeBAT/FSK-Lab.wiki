@@ -1,8 +1,8 @@
-#FSK-Lab Test workflows
+# FSK-Lab Test workflows
 These workflows are part of the FSK-Lab Test Pipeline. They use the [KNIME Testing Framework](https://www.knime.com/blog/enter-the-era-of-automated-workflow-testing-and-validation) to make sure, that workflows already in use are not compromized by potential errors in new FSK-Lab builds. 
 The test workflows are executed by [Travis-CI](https://travis-ci.org/), both in a Linux & Windows environment.
 
-###Structure & Constraints
+### Structure & Constraints
 - Workflow must be compatible to KNIME 3.7.2 & KNIME 4.1.2
 - Self contained:
   - The Workflow needs to contain every resource file within itself.
@@ -17,8 +17,8 @@ The test workflows are executed by [Travis-CI](https://travis-ci.org/), both in 
   - The existence of this file is evidence of the successful test.
 
 
-##Guide to create the Test Workflow
-###
+## Guide to create the Test Workflow
+
 
 ![Basic Test Workflow](https://user-images.githubusercontent.com/38949263/88805241-2e084f80-d1af-11ea-915f-1e47745535e2.PNG)
 
