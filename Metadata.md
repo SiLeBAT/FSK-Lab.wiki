@@ -118,8 +118,10 @@ All the model classes are extending a generic Model class with the only requirem
 
 # BfR JS libraries
 Located at de.bund.bfr.knime.fsklab.nodes/js-lib/bfr.
-- fskmetadata: UI schema
-- fskutil: tiny UI framework, widgets, etc.
+
+Basic UI elements used in the nodes EditorJS, SimulationConfiguratorJS & Joiner:
+- fskmetadata.js: UI schema
+- fskutil.js: tiny UI framework, widgets, etc.
 
 ## UI schema
 JS source that defines all the metadata schemas. The schemas share common metadata elements like parameter or reference. Every metadata element describe each property with attributes:
