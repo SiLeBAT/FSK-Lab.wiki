@@ -2,9 +2,6 @@
 - Embedded H2 database with RAKIP vocabularies.
 - Internal microservice
 
-Internal link
-[I'm a relative reference to a repository file](Home)
-
 ## Embedded database
 The RAKIP vocabularies have been rewritten to a tiny embedded H2 database that is initialized and stored in the ~/.fsk folder. This database includes the following tables:
 * availability
