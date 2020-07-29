@@ -15,3 +15,10 @@ The test workflows are executed by [Travis-CI](https://travis-ci.org/), both in 
 - Output:
   - If the workflow produces the expected result, it will create a file "output.table".
   - The existence of this file is evidence of the successful test.
+
+
+##Guide to create the Test Workflow
+###
+
+
+
