@@ -21,3 +21,16 @@
 * Parameter names and IDs should not contain a dot
 * Parameter defined as input or constant must have a value.
 * Parameters referenced in the default values of other parmaterers must be defined before being referenced.
+
+# Output variables
+Output variables must be defined in the global environment or otherwise will not be available for other models to be joined.
+
+```R
+Out1 <- "Hello"		# global variable created
+test <- function () {
+   Out2 <- "World"	# local variable created
+}
+test()
+print(Out1)	# no problem
+print(Out2)  	# NOT FOUND because this variable is NOT in the workspace anymore
+```
