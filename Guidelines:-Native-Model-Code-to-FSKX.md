@@ -8,7 +8,7 @@ Assuming a model creator has a project that contains the code and all files to r
 
 ## Model Script
 - the model script contains the "starting" code to run the model. Even if the model contains multiple source files, the model script will start the execution of the entire workflow.
-- if the model is python, **remove** if __name__ == '__main__':
+- if the model is python, **remove** `if __name__ == '__main__':`
 - make sure, if there are OUTPUT parameters, they are accessible
 
 ## Visualization Script
